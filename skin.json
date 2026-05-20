@@ -1,0 +1,17 @@
+{
+  "name": "KEI Theme",
+  "author": "Say1ddd",
+  "description": "Steam client with modern-looking theme and slick designs.",
+
+  "github": {
+    "owner": "Say1ddd",
+    "repo_name": "kei-theme"
+  },
+  "header_image": "https://i.imgur.com/image_here.png",
+  "splash_image": "https://i.imgur.com/image_here.png",
+  "tags": ["Example", "Template"],
+  "version": "1.0.0",
+
+  "Steam-WebKit": "webkit.css",
+  "UseDefaultPatches": true
+}
